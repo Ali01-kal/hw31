@@ -1,16 +1,14 @@
-# hw_lesson30_getit
+# hw31 — DI + get_it homework
 
-A new Flutter project.
+Бұл репозиторийде Flutter жобасында:
+- get_it арқылы ApiClient, Repository, UseCase тіркеу
+- Mock/Real сервис (debug/release)
+- Async init (SharedPreferences) runApp алдында
+- Unit test: get_it арқылы dependency подмена
 
-## Getting Started
+## Run
+flutter pub get
+flutter run
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Test
+flutter test
